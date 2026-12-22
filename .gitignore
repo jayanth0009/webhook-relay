@@ -1,0 +1,4 @@
+bin/
+data/
+demo-data/
+*.log
